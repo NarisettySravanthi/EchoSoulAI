@@ -1,0 +1,32 @@
+/* Emotion Theme Colors */
+:root {
+  --emotion-joy: 45, 100%, 85%; /* Soft peach */
+  --emotion-sadness: 230, 60%, 85%; /* Soft blue */
+  --emotion-hope: 280, 50%, 85%; /* Soft lavender */
+  --emotion-anxiety: 0, 60%, 85%; /* Soft pink */
+  --emotion-peace: 150, 40%, 85%; /* Soft mint */
+  
+  /* Darker versions for text */
+  --emotion-joy-text: 45, 80%, 45%;
+  --emotion-sadness-text: 230, 50%, 45%;
+  --emotion-hope-text: 280, 40%, 45%;
+  --emotion-anxiety-text: 0, 50%, 45%;
+  --emotion-peace-text: 150, 35%, 45%;
+}
+
+.emotion-badge {
+  transition: all 0.3s ease;
+  transform-origin: center;
+}
+
+.emotion-badge:hover {
+  transform: scale(1.05);
+}
+
+.emotion-icon {
+  transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.emotion-badge:hover .emotion-icon {
+  transform: rotate(5deg);
+}
